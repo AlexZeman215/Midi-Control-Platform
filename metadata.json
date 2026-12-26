@@ -1,0 +1,6 @@
+{
+  "name": "SignalHub MIDI",
+  "description": "Auto-detecting MIDI and USB device hub with clock management, polyrhythmic trigger dividers, routing modes, and saved parameter presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
